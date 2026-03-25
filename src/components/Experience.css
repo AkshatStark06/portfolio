@@ -1,0 +1,20 @@
+.experience {
+  padding: 100px 80px;
+}
+
+.exp-card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.exp-card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.exp-card li {
+  margin-bottom: 8px;
+  color: #94a3b8;
+}

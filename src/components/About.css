@@ -1,0 +1,13 @@
+.about {
+  padding: 100px 80px;
+}
+
+.about h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.about p {
+  color: #94a3b8;
+  max-width: 600px;
+}
